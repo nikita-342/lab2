@@ -8,4 +8,10 @@ public class PalindromeChecker {
         String reversed = new StringBuilder(word).reverse().toString();
         return word.equals(reversed);
     }
+
+    public static boolean isPalindrome(String word) {
+        String cleanWord = word.toLowerCase();
+        String reversed = new StringBuilder(cleanWord).reverse().toString();
+        return cleanWord.equals(reversed);
+    }
 }
