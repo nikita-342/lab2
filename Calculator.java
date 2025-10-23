@@ -1,7 +1,16 @@
 public class Calculator {
     public static void main(String[] args) {
-        System.out.println("Калькулятор запущен");
-        System.out.println("2 + 3 = " + add(2, 3));
+        System.out.println("🚀 КАЛЬКУЛЯТОР ЗАПУЩЕН");
+        System.out.println("======================");
+
+        // Демонстрация работы
+        int a = 10, b = 3;
+        System.out.println(a + " + " + b + " = " + add(a, b));
+        System.out.println(a + " - " + b + " = " + subtract(a, b));
+        System.out.println(a + " * " + b + " = " + multiply(a, b));
+        System.out.println(a + " / " + b + " = " + divide(a, b));
+
+        System.out.println("======================");
     }
 
     public static int add(int a, int b) {
